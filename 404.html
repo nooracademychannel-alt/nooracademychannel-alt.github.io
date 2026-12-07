@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor Academy</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<script>
+/* Friendly addresses: any spelling of an app name opens that app.
+   e.g. /Al-Ājurrūmiyyah, /alajruumiya, /Ajurrumiyyah -> /al-ajruumiya/ */
+(function(){
+  var p='';
+  try{p=decodeURIComponent(location.pathname)}catch(e){p=location.pathname}
+  var k=p.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  var go=null;
+  if(/aj[ur]+r?u*m|ajru|ajurr|ajrum|ajrumiy|ajruumiy/.test(k)||k.indexOf('آجروم')>=0||p.indexOf('آجروم')>=0||p.indexOf('اجروم')>=0) go='/al-ajruumiya/';
+  else if(/tajw|tajwi|quran|quraan|koran|mushaf/.test(k)||p.indexOf('تجويد')>=0||p.indexOf('قرآن')>=0) go='/quran-tajweed/';
+  if(go){location.replace(go+location.search+location.hash)}
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1120;color:#eef1f8;font:17px/1.6 system-ui,sans-serif;text-align:center;padding:20px}
+a{color:#f2c94c;font-weight:600}
+</style>
+</head>
+<body>
+<div>
+<p>This page doesn't exist. · هذه الصفحة غير موجودة.</p>
+<p><a href="/">Noor Academy apps →</a></p>
+</div>
+</body>
+</html>
