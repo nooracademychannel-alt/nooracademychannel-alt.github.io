@@ -17,6 +17,7 @@
   else if(/tajw|tajwi|quran|quraan|koran|mushaf/.test(k)||p.indexOf('تجويد')>=0||p.indexOf('قرآن')>=0) go='/quran-tajweed/';
   else if(/usul|thalath|thalaath|safin|safeen|mutun|mutoon/.test(k)||p.indexOf('الأصول')>=0||p.indexOf('سفينة')>=0) go='/mutun/';
   else if(/mad[iy]+n|medin|madina/.test(k)||p.indexOf('مدينة')>=0||p.indexOf('المدينة')>=0) go='/madinah/';
+  else if(/voc+ab|mufrad|erayo|erayad/.test(k)||p.indexOf('مفردات')>=0) go='/vocabulary/';
   if(go){location.replace(go+location.search+location.hash)}
 })();
 </script>
